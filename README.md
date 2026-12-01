@@ -1,6 +1,6 @@
 # agv-pathplanner
 
-![CI](https://github.com/<github-user>/agv-pathplanner/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/SerhatCombas/agv-pathplanner/actions/workflows/ci.yml/badge.svg)
 
 Path planning for automated guided vehicles (AGV / FTS) on a warehouse grid, written in modern C++20.
 
